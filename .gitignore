@@ -1,0 +1,17 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Test results
+**/TestResults/
+
+# Runtime-generated data
+Data/
+
+# IDE and OS files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
