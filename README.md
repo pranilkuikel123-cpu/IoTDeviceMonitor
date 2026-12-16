@@ -6,7 +6,7 @@ is saved to JSON immediately and recorded in a TXT activity log.
 
 ## How to run
 
-You need the .NET 7 SDK or newer.
+You need the .NET 8 SDK or newer.
 
 - **Visual Studio:** open `IoTDeviceMonitor.sln`, set **IoTDeviceMonitor.App** as the startup project, press **Ctrl+F5**.
 - **Command line:** `dotnet run --project IoTDeviceMonitor.App`
