@@ -14,4 +14,79 @@ Data/
 *.user
 *.suo
 Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ==========================================
+# macOS Files
+# ==========================================
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# ==========================================
+# Temporary and Backup Files
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.swp
+*.swo
+*.log
+*.stackdump
+
+# ==========================================
+# Database Files
+# ==========================================
+*.mdf
+*.ldf
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# Environment Variables and Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# ==========================================
+# Publishing
+# ==========================================
+*.publishsettings
+*.pubxml.user
+
+# ==========================================
+# Crash Dumps
+# ==========================================
+*.dmp
+*.hdmp
+*.mdmp
+
+# ==========================================
+# Documentation Build Outputs
+# ==========================================
+DocProject/buildhelp/
+csx/
+*.chm
+*.hhc
+*.hhk
+*.hhp
