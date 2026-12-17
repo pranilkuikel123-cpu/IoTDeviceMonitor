@@ -81,7 +81,9 @@ public sealed class JsonDeviceRepository : IRepository<DeviceInventory>
     private void SetAside(string path)
     {
         if (!File.Exists(path)) return;
-        string newPath = $"{path}.damaged-{DateTime.UtcNow:yyyyMMddHHmmssfff}";
+
+        string newPath = $"{path}.damaged-{DateTime.UtcNow:yyyyMMddHHmmssfff}-{Guid.NewGuid():N}";
+
         try
         {
             File.Move(path, newPath);
@@ -89,7 +91,8 @@ public sealed class JsonDeviceRepository : IRepository<DeviceInventory>
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
         {
-            throw new StorageException($"Could not set aside {Path.GetFileName(path)}: {ex.Message}", ex);
+            throw new StorageException(
+                $"Could not set aside {Path.GetFileName(path)}: {ex.Message}", ex);
         }
     }
 
