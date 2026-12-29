@@ -6,7 +6,7 @@ is saved to JSON immediately and recorded in a TXT activity log.
 
 ## How to run
 
-You need the .NET 8 SDK or newer.
+You need the .NET 7 SDK or newer.
 
 - **Visual Studio:** open `IoTDeviceMonitor.sln`, set **IoTDeviceMonitor.App** as the startup project, press **Ctrl+F5**.
 - **Command line:** `dotnet run --project IoTDeviceMonitor.App`
@@ -37,6 +37,29 @@ Everything is in the `Data` folder beside the solution file.
 | `UI` | Menu, questions and tables | all of the above |
 
 `Program.cs` is the only place that chooses concrete classes and connects them.
+
+## UML diagrams
+
+The editable Mermaid source for these pictures is in [docs/UML.md](docs/UML.md).
+
+### Class diagram
+
+`Device` is the abstract parent of the three device types. `DeviceService` depends on interfaces, which the
+file-handling classes implement.
+
+![Class diagram](docs/images/class-diagram.png)
+
+### Sequence diagram: adding a device
+
+The new inventory is saved before the program starts using it, so a failed save changes nothing.
+
+![Sequence diagram for adding a device](docs/images/sequence-add-device.png)
+
+### Sequence diagram: loading with recovery
+
+If the main file is missing or damaged, the backup is used and the main file is repaired.
+
+![Sequence diagram for loading with recovery](docs/images/sequence-load-recovery.png)
 
 ## Design decisions
 
